@@ -31,12 +31,22 @@
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### FlutterShip — AI Flutter Release Agent
 An open-source Python CLI with an AI agent at its core. Reads any Flutter project automatically, detects the build pattern (flavor / dart-define / dotenv), builds APK + AAB + IPA **in parallel**, explains build failures in plain English, and submits to the App Store & Play Store — with credentials secured in an AES-256-GCM encrypted vault the AI never sees.
 
 `Python` · `Gemini` · `Flutter` · `AES-256 vault` · `CLI`
+
+### ssl_cli — Production Flutter Scaffolding CLI
+An opinionated command-line companion for building production-ready Flutter apps fast. Generates full **Clean Architecture** projects and modules (domain / data / presentation), lets you pick **Riverpod or Bloc** at scaffold time, and ships a preconfigured design system (global widgets, asset & color enums). Automates the tedious parts too — flavored builds with obfuscation, auto-sharing APKs to Telegram, asset sync, `build_runner`, and doc generation — all from one CLI.
+
+`Dart` · `CLI` · `Clean Architecture` · `Riverpod / Bloc` · `DevOps automation`
+
+### AutoSafe JSON — Type-Safe JSON for Dart/Flutter
+A package that ends JSON type mismatches for good. It automatically coerces every JSON value to a safe type, preventing the dreaded `type 'X' is not a subtype of type 'Y'` runtime errors that plague Dart/Flutter apps consuming real-world APIs.
+
+`Dart` · `Flutter` · `JSON` · `pub package`
 
 ---
 
@@ -44,6 +54,7 @@ An open-source Python CLI with an AI agent at its core. Reads any Flutter projec
 
 - **End-to-end delivery** — from mobile UI to backend APIs to deployment pipelines.
 - **Production experience** — shipped and maintained apps used by real users, including payment and fintech integrations.
+- **Developer tooling** — I build CLIs and packages that remove boilerplate so teams ship features, not plumbing.
 - **DevOps fluency** — Docker, GitLab CI/CD, server provisioning, and secure credential handling.
 - **A security mindset** — encrypted credential management, signing pipelines, and safe LLM integrations.
 
