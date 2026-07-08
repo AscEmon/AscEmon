@@ -1,35 +1,62 @@
-# Hi there! 👋
+# Hi there, I'm Sayed 👋
 
-I'm Sayed, and I'm a software developer currently learning and exploring new technologies. Here are some of the things I'm currently working on:
+**Senior Software Engineer** with 6+ years building production mobile apps, backend systems, and — more recently — AI agents that automate real engineering work. I ship end-to-end: Flutter frontends, Python/Node backends, and CI/CD pipelines.
 
-- 🚀 Currently Learning and building projects with Jetpack Compose, Kotlin, and Swift.
-- 💻 Ask me about Flutter, Dart.
-- ⚽ A huge fan of FIFA, and love to talk about it.
+- 🤖 **Working in:** AI agent development — tool-calling, agentic workflows, RAG, and secure LLM integrations.
+- 💻 **Ask me about:** Flutter, Dart, Python (FastAPI), and mobile architecture.
+- 🌱 **Recently added to my stack:** Python, Node.js, MongoDB, Docker, and agentic AI.
+- 🎓 **Exploring:** on-device ML security and research — heading toward a PhD.
+- ⚽ Huge FIFA fan — always up for talking football.
 
-<!-- Contact Section -->
+---
+
+## 🛠️ Languages and Tools
+
 <div align="left">
-  <h2>Let's Connect!</h2>
-  <p>
-    <a href="mailto:sayem227@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png"/></a>
-    <a href="https://www.linkedin.com/in/abu-sayed-chowdhury/"><img src="https://img.icons8.com/color/48/000000/linkedin.png"/></a>
-    <a href="live:sayem227_1"><img src="https://img.icons8.com/color/48/000000/skype.png"/></a>
-    <a href="https://medium.com/@sayem227"><img src="https://img.icons8.com/color/48/000000/medium.png"/></a>
-  </p>
+  <img src="https://img.icons8.com/color/48/000000/flutter.png" alt="Flutter"/>
+  <img src="https://img.icons8.com/color/48/000000/dart.png" alt="Dart"/>
+  <img src="https://img.icons8.com/color/48/000000/kotlin.png" alt="Kotlin"/>
+  <img src="https://img.icons8.com/color/48/000000/swift.png" alt="Swift"/>
+  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python"/>
+  <img src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js"/>
+  <img src="https://img.icons8.com/color/48/000000/mongodb.png" alt="MongoDB"/>
+  <img src="https://img.icons8.com/color/48/000000/docker.png" alt="Docker"/>
+  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java"/>
+  <img src="https://img.icons8.com/color/48/000000/firebase.png" alt="Firebase"/>
+  <img src="https://img.icons8.com/color/48/000000/git.png" alt="Git"/>
+  <img src="https://img.icons8.com/color/48/000000/trello.png" alt="Trello"/>
 </div>
 
+**AI / Agents:** `LLM tool-calling` · `Gemini / Claude / OpenAI APIs` · `Agentic workflows` · `RAG`
 
-<!-- Tech Stack Section -->
+---
+
+## 🚀 Featured Project
+
+### FlutterShip — AI Flutter Release Agent
+An open-source Python CLI with an AI agent at its core. Reads any Flutter project automatically, detects the build pattern (flavor / dart-define / dotenv), builds APK + AAB + IPA **in parallel**, explains build failures in plain English, and submits to the App Store & Play Store — with credentials secured in an AES-256-GCM encrypted vault the AI never sees.
+
+`Python` · `Gemini` · `Flutter` · `AES-256 vault` · `CLI`
+
+---
+
+## 💼 What I Bring
+
+- **End-to-end delivery** — from mobile UI to backend APIs to deployment pipelines.
+- **Production experience** — shipped and maintained apps used by real users, including payment and fintech integrations.
+- **DevOps fluency** — Docker, GitLab CI/CD, server provisioning, and secure credential handling.
+- **A security mindset** — encrypted credential management, signing pipelines, and safe LLM integrations.
+
+---
+
+## 🤝 Let's Connect
+
 <div align="left">
-  <h2>Language and Tools</h2>
-  <p>
-    <img src="https://img.icons8.com/color/48/000000/flutter.png"/>
-    <img src="https://img.icons8.com/color/48/000000/dart.png"/>
-    <img src="https://img.icons8.com/color/48/000000/kotlin.png"/>
-    <img src="https://img.icons8.com/color/48/000000/swift.png"/>
-    <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/>
-    <img src="https://img.icons8.com/color/48/000000/git.png"/>
-    <img src="https://img.icons8.com/color/48/000000/trello.png"/>
-    <img src="https://img.icons8.com/color/48/000000/firebase.png"/>
- 
-  </p>
+  <a href="mailto:sayem227@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/abu-sayed-chowdhury/"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@sayem227"><img src="https://img.icons8.com/color/48/000000/medium.png" alt="Medium"/></a>
 </div>
+
+---
+
+*Open to collaborating on AI agents, Flutter tooling, and open-source developer tools.*
