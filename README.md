@@ -1,10 +1,10 @@
 # Abu Sayed Chowdhury
 
-**Senior Software Engineer · Mobile Security · CI/CD · Applied AI** · Dhaka, Bangladesh
+**Senior Software Engineer ·Software Engineering for AI · Empirical Software Engineering · Mobile Security · CI/CD · Applied AI · On-Device LLM · NLP** · Dhaka, Bangladesh
 
 I build security-first mobile systems for banking and fintech, automate the CI/CD pipelines around them, and study how LLMs behave on real software-engineering data. 6+ years in production, 25+ apps shipped to 250K+ users. I lead by turning team practice into tools and standards that other engineers then ship with.
 
-[Portfolio](https://ascemon.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/abu-sayed-chowdhury/) · [Medium](https://medium.com/@sayem227) · [Email](mailto:sayem227@gmail.com) · [ORCID](https://orcid.org/0009-0004-8061-4447)
+[Portfolio](https://ascemon.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/abu-sayed-chowdhury/) · [Medium](https://medium.com/@sayem227) · [Email](mailto:[EMAIL_ADDRESS]) · [ORCID](https://orcid.org/0009-0004-8061-4447) · [Google Scholer](https://scholar.google.com/citations?user=TkDpRgsAAAAJ&hl=en)
 
 ---
 
