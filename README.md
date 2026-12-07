@@ -1,20 +1,20 @@
 # Abu Sayed Chowdhury
 
-**Senior Software Engineer ·Software Engineering for AI · Empirical Software Engineering · Mobile Security · CI/CD · Applied AI · On-Device LLM · NLP** · Dhaka, Bangladesh
+**Senior Software Engineer · Software Engineering for AI · Empirical Software Engineering · Mobile Security · CI/CD · Applied AI · On-Device LLM · NLP** · Dhaka, Bangladesh
 
-I build security-first mobile systems for banking and fintech, automate the CI/CD pipelines around them, and study how LLMs behave on real software-engineering data. 6+ years in production, 25+ apps shipped to 250K+ users. I lead by turning team practice into tools and standards that other engineers then ship with.
+I build security-first mobile systems for banking and fintech, automate the CI/CD pipelines around them, and study how LLMs behave on real software-engineering data. 6.5+ years in production, 35+ apps shipped to 400K+ users. I lead by turning team practice into tools and standards that other engineers then ship with.
 
-[Portfolio](https://ascemon.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/abu-sayed-chowdhury/) · [Medium](https://medium.com/@sayem227) · [Email](mailto:[EMAIL_ADDRESS]) · [ORCID](https://orcid.org/0009-0004-8061-4447) · [Google Scholer](https://scholar.google.com/citations?user=TkDpRgsAAAAJ&hl=en)
+[Portfolio](https://ascemon.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/abu-sayed-chowdhury/) · [Medium](https://medium.com/@sayem227) · [Email](mailto:sayem227@gmail.com) · [ORCID](https://orcid.org/0009-0004-8061-4447) · [Google Scholar](https://scholar.google.com/citations?user=TkDpRgsAAAAJ&hl=en)
 
 ---
 
 ## What I work on
 
-| Track                                  | What I do                                                                                                                                                                                                                               | Evidence                                                                                                                                                                                                                                                              |
-| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Mobile security** (banking, fintech) | Hardware-backed device binding (Android Keystore / StrongBox), Play Integrity attestation, proof-of-possession token binding, and runtime threat detection. Client-side checks are treated as signals; enforcement stays on the server. | [`fintech_security`](https://pub.dev/packages/fintech_security), [FlutterShip](https://github.com/AscEmon/fluttership) (encrypted credential vault), [flutter-ai-orchestration](https://github.com/AscEmon/flutter-ai-orchestration) (secret deny-lists, guard hooks) |
-| **Repo mining and CI/CD**              | Mining failed GitHub Actions runs into a human-labeled dataset, evaluating LLM diagnosis against it, and running shared GitLab CI templates with automated MobSF scanning across the mobile team's Flutter projects.                    | [CI Doctor](https://github.com/AscEmon/ci-doctor), [FlutterShip](https://github.com/AscEmon/fluttership)                                                                                                                                                              |
-| **On-device and local LLMs**           | Research on whether LLM-era IP (system prompts, adapters, model endpoints) is exposed in shipped Android apps. Running open-weight models locally (Qwen 2.5 7B/14B via Ollama) and measuring where they fall short.                     | Research in progress; local-model results in [CI Doctor](https://github.com/AscEmon/ci-doctor#results)                                                                                                                                                                |
+| Track                                  | What I do                                                                                                                                                                                                                               | Evidence                                                                                                                                                                                                                                                                                                    |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Mobile security** (banking, fintech) | Hardware-backed device binding (Android Keystore / StrongBox), Play Integrity attestation, proof-of-possession token binding, and runtime threat detection. Client-side checks are treated as signals; enforcement stays on the server. | [CI Doctor](https://github.com/AscEmon/ci-doctor) (prompt-injection-aware analysis, secret redaction), [FlutterShip](https://github.com/AscEmon/fluttership) (encrypted credential vault), [flutter-ai-orchestration](https://github.com/AscEmon/flutter-ai-orchestration) (secret deny-lists, guard hooks) |
+| **Repo mining and CI/CD**              | Mining failed GitHub Actions runs into a human-labeled dataset, evaluating LLM diagnosis against it, and running shared GitLab CI templates with automated MobSF scanning across the mobile team's Flutter projects.                    | [CI Doctor](https://github.com/AscEmon/ci-doctor), [FlutterShip](https://github.com/AscEmon/fluttership)                                                                                                                                                                                                    |
+| **On-device and local LLMs**           | Research on whether LLM-era IP (system prompts, adapters, model endpoints) is exposed in shipped Android apps. Running open-weight models locally (Qwen 2.5 7B/14B via Ollama) and measuring where they fall short.                     | Research in progress; local-model results in [CI Doctor](https://github.com/AscEmon/ci-doctor#results)                                                                                                                                                                                                      |
 
 ---
 
@@ -34,10 +34,6 @@ Research prototype with a repo-mining pipeline, a 14-category labeling guideline
 - Tools and a much larger model did not beat the small model, and tuning inflated the dev score by 13 points. The README reports these negative results and its limitations in full.
 - Built for hostile input: a prompt-injection-aware analyzer, audited secret redaction, read-only tokens, and the fix commit never shown to the model.
 - About 1,190 offline tests. Python 3.12, `uv`, Ruff, mypy, pytest. A paper draft and dataset release are in progress.
-
-### [`fintech_security`](https://pub.dev/packages/fintech_security) — runtime threat detection for Flutter
-
-MIT-licensed plugin for Android and iOS: root and jailbreak detection, VPN and proxy detection with live monitoring, screenshot and screen-recording prevention, emulator, developer-mode and accessibility-service detection, plus opt-in USB-debugging and Frida/instrumentation detection.
 
 ### [flutter-ai-orchestration](https://github.com/AscEmon/flutter-ai-orchestration) — a safe harness for AI coding agents
 
@@ -64,6 +60,8 @@ Detects a Flutter project's flavors and `dart-define` setup, builds APK, AAB and
 
 ## Research
 
+**Interests:** software engineering for AI, empirical software engineering (mining software repositories, CI/CD), on-device LLM security, and NLP.
+
 - **CI Doctor** — LLM diagnosis of mobile CI failures; paper draft and dataset release in progress. Next: a security study of prompt injection through CI logs.
 - **On-device LLM IP exposure** — automated APK analysis pipeline and a labeled taxonomy, piloted on F-Droid apps; scaling and validation in progress.
 - **Published:** _Emotion Detection and Empathetic Response Generation in Bengali Chatbots with Transformer Based mBERT_, ICCIT 2025 ([IEEE Xplore](https://ieeexplore.ieee.org/document/11490177)).
@@ -84,6 +82,6 @@ Detects a Flutter project's flavors and `dart-define` setup, builds APK, AAB and
 
 **Education:** M.Sc. Computer Science, Jahangirnagar University · B.Sc. Computer Science, BAIUST (CGPA 3.87/4.00)
 
-**Open to** senior mobile, mobile-security and applied-AI engineering roles, and to research collaboration on on-device ML security and CI/CD.
+**Open to** senior mobile, mobile-security and applied-AI engineering roles, and to research collaboration on software engineering for AI, empirical studies of CI/CD, and on-device ML security.
 
 Outside work: football.
